@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="popup.css" />
+  <title>AI Chat Export</title>
+</head>
+<body>
+  <div class="container">
+    <h1>AI Chat Export</h1>
+    <p id="status" class="status">Detecting platform…</p>
+    <div id="actions" class="actions hidden">
+      <button id="btn-copy" class="btn btn-primary">📋 Copy to Clipboard</button>
+      <button id="btn-download" class="btn btn-secondary">📥 Download Markdown</button>
+    </div>
+    <p id="feedback" class="feedback hidden"></p>
+  </div>
+  <script src="../dist/popup.iife.js"></script>
+</body>
+</html>
