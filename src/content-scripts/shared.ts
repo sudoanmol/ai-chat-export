@@ -89,11 +89,8 @@ export function listenForExport(
 
     if (msg.action === "copy") {
       const plainText = messagesToPlainText(messages, title, assistantName);
-      navigator.clipboard
-        .writeText(plainText ?? "")
-        .then(() => sendResponse({ success: true }))
-        .catch(() => sendResponse({ error: "Clipboard write failed" }));
-      return true; // keep channel open for async response
+      sendResponse({ plainText });
+      return;
     }
 
     const markdown = messagesToMarkdown(messages, title, assistantName);

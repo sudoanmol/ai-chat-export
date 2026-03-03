@@ -22,7 +22,8 @@ async function sendAction(action: "copy" | "download") {
       return;
     }
 
-    if (action === "copy") {
+    if (action === "copy" && response?.plainText) {
+      await navigator.clipboard.writeText(response.plainText);
       showFeedback("Copied to clipboard ✓");
     } else if (action === "download" && response?.markdown) {
       const blob = new Blob([response.markdown], { type: "text/markdown" });
