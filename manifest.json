@@ -4,6 +4,12 @@
   "version": "1.0.0",
   "description": "Export conversations from ChatGPT and Claude.ai as Markdown or copy to clipboard",
   "permissions": ["activeTab", "clipboardWrite"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ai-chat-export@example.com",
+      "strict_min_version": "109.0"
+    }
+  },
   "content_scripts": [
     {
       "matches": ["https://chatgpt.com/*", "https://chat.openai.com/*"],

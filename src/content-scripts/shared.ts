@@ -84,16 +84,17 @@ export function listenForExport(
 
     if (messages.length === 0) {
       sendResponse({ error: "No messages found. Are you on a conversation?" });
-      return;
+      return true;
     }
 
     if (msg.action === "copy") {
       const plainText = messagesToPlainText(messages, title, assistantName);
       sendResponse({ plainText });
-      return;
+      return true;
     }
 
     const markdown = messagesToMarkdown(messages, title, assistantName);
     sendResponse({ markdown, filename: safeFilename(title) });
+    return true;
   });
 }
