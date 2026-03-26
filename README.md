@@ -1,6 +1,6 @@
 # AI Chat Export
 
-Chrome extension to export conversations from ChatGPT and Claude.ai as Markdown or plain text to clipboard.
+Browser extension to export conversations from ChatGPT and Claude.ai as Markdown or plain text to clipboard. Works on Chrome and Firefox.
 
 ## Install
 
@@ -13,10 +13,19 @@ Chrome extension to export conversations from ChatGPT and Claude.ai as Markdown 
    pnpm run build
    ```
 
-2. Open `chrome://extensions` in Chrome
-3. Enable **Developer mode** (top right toggle)
-4. Click **Load unpacked** and select the `ai-chat-export` folder
-5. Navigate to a ChatGPT or Claude conversation
+2. Load the extension in your browser:
+
+   **Chrome**
+   1. Open `chrome://extensions`
+   2. Enable **Developer mode** (top right toggle)
+   3. Click **Load unpacked** and select the `ai-chat-export` folder
+
+   **Firefox**
+   1. Open `about:debugging#/runtime/this-firefox`
+   2. Click **Load Temporary Add-on…**
+   3. Select the `manifest.json` file in the `ai-chat-export` folder
+
+3. Navigate to a ChatGPT or Claude conversation
 
 ## Usage
 
