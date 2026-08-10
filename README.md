@@ -33,6 +33,9 @@ Browser extension to export conversations from ChatGPT and Claude.ai as Markdown
 - **Copy to Clipboard** — copies the conversation as plain text
 - **Download Markdown** — downloads a `.md` file with full formatting
 
+For ChatGPT, long and collapsed responses are exported from the complete message
+markup rather than only the text currently visible in the viewport.
+
 ## Development
 
 ```sh
